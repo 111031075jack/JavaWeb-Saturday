@@ -28,8 +28,4 @@ public class GameServlet extends HttpServlet {
 		resp.getWriter().print(message);
 	}
 	
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 278f964064a3a4b5f2096ee5b8aad6d5384e05c4
