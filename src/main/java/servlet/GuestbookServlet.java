@@ -1,11 +1,8 @@
 package servlet;
 
 import java.io.IOException;
-<<<<<<< HEAD
 import java.text.SimpleDateFormat;
 import java.util.Date;
-=======
->>>>>>> 278f964064a3a4b5f2096ee5b8aad6d5384e05c4
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
@@ -24,7 +21,6 @@ public class GuestbookServlet extends HttpServlet {
 		resp.setContentType("text/html;charset=UTF-8"); // 給瀏覽器看的內容編碼
 		
 		// 取得 request 資料
-<<<<<<< HEAD
 		String nickname = req.getParameter("nickname"); // 取得暱稱
 		String content = req.getParameter("content"); // 取得留言內容
 		
@@ -55,33 +51,3 @@ public class GuestbookServlet extends HttpServlet {
 	}
 	
 }
-=======
-		String nickname = req.getParameter("nickname");
-		String content = req.getParameter("content");
-		
-		String html = """
-				<html>
-				<head>
-					<title>訪客留言版</title>
-				</head>
-				<body>
-						您輸入的內容: <br />
-						nickname: %s <br />
-						content: %s <br />
-						
-				</body>
-			</html>
-			""";
-		html = String.format(html, nickname, content);
-		
-		resp.getWriter().print(html);
-		
-		// 印出資料
-		resp.getWriter().print("nickname = " + nickname);
-		resp.getWriter().print(", ");
-		resp.getWriter().print("content = " + content);
-		
-	}
-	
-}
->>>>>>> 278f964064a3a4b5f2096ee5b8aad6d5384e05c4
