@@ -10,11 +10,7 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.13.0</version>
         <configuration>
-<<<<<<< HEAD
           <release>21</release>
-=======
-          <release>17</release>
->>>>>>> 278f964064a3a4b5f2096ee5b8aad6d5384e05c4
         </configuration>
       </plugin>
       <plugin>
